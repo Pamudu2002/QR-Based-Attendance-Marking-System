@@ -31,3 +31,6 @@ Thumbs.db
 
 # Phone simulator keys (apps/backend/scripts/sim-phone.ts)
 .sim-phone-*.json
+
+# Promo material (local only)
+/promo/
